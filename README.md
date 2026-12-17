@@ -3,8 +3,8 @@
 Repositorio de estudio organizado por conceptos. Cada concepto contiene tres archivos:
 
 - `teoria.md`: explicación, sintaxis, reglas importantes y errores comunes.
-- `ejemplo-minimo.js`: ejemplo mínimo comentado para comprender el concepto.
-- `variantes.js`: varias implementaciones del mismo concepto en contextos distintos.
+- `ejemplo-minimo.*`: ejemplo mínimo comentado para comprender el concepto (`.js`, `.ts` o `.css`, según la tecnología).
+- `variantes.*`: varias implementaciones del mismo concepto en contextos distintos.
 
 ## Contenido
 
