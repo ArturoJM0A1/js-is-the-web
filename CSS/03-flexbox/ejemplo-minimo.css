@@ -1,0 +1,16 @@
+// Flexbox
+// Ejemplo mínimo para aislar el concepto.
+// Consulta teoria.md para reglas, contexto y limitaciones.
+
+.contenedor {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.item {
+  flex: 1 1 12rem;
+}

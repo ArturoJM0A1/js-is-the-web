@@ -1,0 +1,13 @@
+// !important
+// Ejemplo mínimo para aislar el concepto.
+// Consulta teoria.md para reglas, contexto y limitaciones.
+
+/* La declaración importante prevalece sobre una normal
+   del mismo origen y contexto de cascada. */
+.boton {
+  background: navy !important;
+}
+
+#panel .boton {
+  background: gray;
+}

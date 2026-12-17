@@ -1,0 +1,26 @@
+// Variables CSS (Custom Properties): variantes en distintos contextos.
+// Cada bloque es independiente salvo que se indique lo contrario.
+
+/* Automóviles: tema de inventario. */
+.auto-catalogo {
+  --color-marca: #173c67;
+  --radio-card: .5rem;
+}
+.auto-card {
+  color: var(--color-marca);
+  border-radius: var(--radio-card);
+}
+
+/* Perfumes: tema elegante reutilizable. */
+.perfume-catalogo {
+  --color-acento: #6b3d72;
+  --espacio-card: 1.25rem;
+}
+.perfume-card {
+  border-color: var(--color-acento);
+  padding: var(--espacio-card);
+}
+
+/* Equipos: cambiar token en el elemento raíz del equipo. */
+.team-card { --team-color: #146b38; color: var(--team-color); }
+.team-card[data-team="visitante"] { --team-color: #8d1d2c; }

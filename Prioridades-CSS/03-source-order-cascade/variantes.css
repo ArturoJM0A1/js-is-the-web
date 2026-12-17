@@ -1,0 +1,23 @@
+// Source Order (Cascada): variantes en distintos contextos.
+// Cada bloque es independiente salvo que se indique lo contrario.
+
+/* Auto: las reglas se cargan en este orden. */
+.auto-card { border-color: gray; }
+.auto-card { border-color: navy; } /* gana */
+
+/* Perfume: empate de clase. */
+.perfume-card { color: black; }
+.perfume-card { color: purple; } /* gana */
+
+/* Equipo: capas para definir orden deliberado. */
+@layer base, componentes, ajustes;
+
+@layer base {
+  .team-card { padding: 1rem; }
+}
+@layer componentes {
+  .team-card { border: 1px solid #777; }
+}
+@layer ajustes {
+  .team-card { border-radius: .5rem; }
+}

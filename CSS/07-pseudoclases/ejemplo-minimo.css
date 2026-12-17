@@ -1,0 +1,20 @@
+// Pseudo-clases
+// Ejemplo mínimo para aislar el concepto.
+// Consulta teoria.md para reglas, contexto y limitaciones.
+
+button:hover {
+  background: #222;
+  color: white;
+}
+
+input:focus-visible {
+  outline: 3px solid royalblue;
+}
+
+input:disabled {
+  opacity: .5;
+}
+
+li:nth-child(odd) {
+  background: #eee;
+}

@@ -1,0 +1,15 @@
+// Specificity
+// Ejemplo mínimo para aislar el concepto.
+// Consulta teoria.md para reglas, contexto y limitaciones.
+
+/* Tipo: 0-0-0-1 */
+p { color: black; }
+
+/* Clase: 0-0-1-0 */
+.texto { color: blue; }
+
+/* ID: 0-1-0-0 */
+#principal { color: red; }
+
+/* La regla de ID gana entre estas declaraciones
+   del mismo origen, capa e importancia. */

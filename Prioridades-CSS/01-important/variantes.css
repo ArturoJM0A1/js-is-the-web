@@ -1,0 +1,16 @@
+// !important: variantes en distintos contextos.
+// Cada bloque es independiente salvo que se indique lo contrario.
+
+/* Auto: reserva !important para una utilidad excepcional. */
+.texto-solo-lectura { color: #666 !important; }
+
+/* Perfumes: evita esto como patrón general. */
+.perfume-card { color: purple !important; }
+
+/* Equipos: una regla normal no vence a una importante
+   equivalente del mismo contexto. */
+.team-card { border-color: green; }
+.team-card { border-color: red !important; }
+
+/* Mejor alternativa: corregir selector, capa o arquitectura
+   antes de introducir nuevos !important. */

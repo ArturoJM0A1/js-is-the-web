@@ -1,0 +1,23 @@
+// Selectores
+// Ejemplo mínimo para aislar el concepto.
+// Consulta teoria.md para reglas, contexto y limitaciones.
+
+/* Selecciona por tipo. */
+p {
+  color: #222;
+}
+
+/* Selecciona por clase. */
+.tarjeta {
+  padding: 1rem;
+}
+
+/* Selecciona por identificador. */
+#principal {
+  max-width: 70rem;
+}
+
+/* Selecciona por atributo. */
+button[disabled] {
+  opacity: 0.5;
+}

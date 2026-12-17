@@ -1,0 +1,16 @@
+// Pseudo-elementos
+// Ejemplo mínimo para aislar el concepto.
+// Consulta teoria.md para reglas, contexto y limitaciones.
+
+.aviso::before {
+  content: "Nota: ";
+  font-weight: 700;
+}
+
+.titulo::after {
+  content: " ✓";
+}
+
+.parrafo::first-letter {
+  font-size: 2rem;
+}

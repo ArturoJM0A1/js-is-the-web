@@ -1,0 +1,14 @@
+// Source Order (Cascada)
+// Ejemplo mínimo para aislar el concepto.
+// Consulta teoria.md para reglas, contexto y limitaciones.
+
+/* Misma especificidad y contexto: gana la última. */
+.boton {
+  background: blue;
+}
+
+.boton {
+  background: green;
+}
+
+/* Resultado: verde. */

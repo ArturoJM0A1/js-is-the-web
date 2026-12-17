@@ -1,0 +1,14 @@
+// Display: variantes en distintos contextos.
+// Cada bloque es independiente salvo que se indique lo contrario.
+
+/* Automóviles: panel usa grid para tarjetas. */
+.auto-list { display: grid; }
+
+/* Perfumes: etiqueta fluye junto al texto. */
+.perfume-tag { display: inline-block; padding: .25rem .5rem; }
+
+/* Equipos: nombre y puntos se distribuyen con flex. */
+.team-row { display: flex; align-items: center; gap: .75rem; }
+
+/* Estado que no debe aparecer en el layout. */
+.is-hidden { display: none; }

@@ -1,0 +1,20 @@
+// Position
+// Ejemplo mínimo para aislar el concepto.
+// Consulta teoria.md para reglas, contexto y limitaciones.
+
+.contenedor {
+  position: relative;
+  min-height: 12rem;
+}
+
+.etiqueta {
+  position: absolute;
+  top: .5rem;
+  right: .5rem;
+}
+
+.barra-fija {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+}

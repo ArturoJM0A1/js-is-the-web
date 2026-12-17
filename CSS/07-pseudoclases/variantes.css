@@ -1,0 +1,15 @@
+// Pseudo-clases: variantes en distintos contextos.
+// Cada bloque es independiente salvo que se indique lo contrario.
+
+/* Automóviles: tarjeta al pasar el puntero. */
+.auto-card:hover { transform: translateY(-2px); }
+
+/* Perfumes: resaltar el elemento seleccionado. */
+.perfume-option:checked + label { font-weight: 700; }
+
+/* Equipos: destacar el primer elemento y excluir inactivos. */
+.team-list li:first-child { border-top: 2px solid currentColor; }
+.team-list li:not(.activo) { opacity: .6; }
+
+/* Accesibilidad: foco de teclado visible. */
+.team-list a:focus-visible { outline: 2px solid royalblue; }

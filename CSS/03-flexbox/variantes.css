@@ -1,0 +1,28 @@
+// Flexbox: variantes en distintos contextos.
+// Cada bloque es independiente salvo que se indique lo contrario.
+
+/* Automóviles: acciones alineadas en una fila. */
+.auto-actions {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: .75rem;
+}
+
+/* Perfumes: tarjetas en fila con salto de línea. */
+.perfume-grid {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: stretch;
+  gap: 1rem;
+}
+.perfume-grid > article { flex: 1 1 14rem; }
+
+/* Equipo: escudo y nombre centrados. */
+.team-heading {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: .5rem;
+}

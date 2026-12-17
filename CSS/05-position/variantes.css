@@ -1,0 +1,24 @@
+// Position: variantes en distintos contextos.
+// Cada bloque es independiente salvo que se indique lo contrario.
+
+.auto-card { position: relative; }
+.auto-card .estado {
+  position: absolute;
+  top: .5rem;
+  right: .5rem;
+}
+
+.perfume-toolbar {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.team-help {
+  position: fixed;
+  right: 1rem;
+  bottom: 1rem;
+}
+
+/* Un elemento relative mantiene su espacio original. */
+.team-logo { position: relative; left: .25rem; }

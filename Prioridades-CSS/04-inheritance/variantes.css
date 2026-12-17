@@ -1,0 +1,22 @@
+// Inheritance: variantes en distintos contextos.
+// Cada bloque es independiente salvo que se indique lo contrario.
+
+/* Auto: el texto hereda la tipografía del catálogo. */
+.auto-catalogo {
+  font-family: Arial, sans-serif;
+  color: #173c67;
+}
+
+/* Perfumes: el hijo puede heredar el color. */
+.perfume-catalogo { color: #6b3d72; }
+.perfume-card .descripcion { color: inherit; }
+
+/* Equipos: custom property heredada. */
+.team-card {
+  --team-color: #146b38;
+  color: var(--team-color);
+}
+.team-card .nombre { color: inherit; }
+
+/* El borde no se hereda automáticamente. */
+.team-card .escudo { border: inherit; }

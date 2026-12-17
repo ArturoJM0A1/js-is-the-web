@@ -1,0 +1,14 @@
+// Variables CSS (Custom Properties)
+// Ejemplo mínimo para aislar el concepto.
+// Consulta teoria.md para reglas, contexto y limitaciones.
+
+:root {
+  --color-principal: #174a7e;
+  --espaciado: 1rem;
+}
+
+.boton {
+  color: white;
+  background: var(--color-principal);
+  padding: var(--espaciado);
+}

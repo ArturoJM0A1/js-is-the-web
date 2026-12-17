@@ -1,0 +1,29 @@
+// CSS Grid: variantes en distintos contextos.
+// Cada bloque es independiente salvo que se indique lo contrario.
+
+/* Inventario de automóviles. */
+.autos-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+  gap: 1rem;
+}
+
+/* Catálogo de perfumes con una columna destacada. */
+.perfumes-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  grid-template-rows: auto;
+  gap: 1.25rem;
+}
+.perfumes-grid .destacado { grid-row: span 2; }
+
+/* Tabla visual de equipos. */
+.equipos-layout {
+  display: grid;
+  grid-template-areas: "escudo nombre" "escudo puntos";
+  grid-template-columns: 5rem 1fr;
+  gap: .5rem;
+}
+.escudo { grid-area: escudo; }
+.nombre { grid-area: nombre; }
+.puntos { grid-area: puntos; }

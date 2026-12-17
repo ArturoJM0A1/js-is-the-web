@@ -1,0 +1,19 @@
+// Selectores: variantes en distintos contextos.
+// Cada bloque es independiente salvo que se indique lo contrario.
+
+/* Automóviles: clase por categoría. */
+.auto-card { border: 1px solid #999; }
+.auto-card[data-status="used"] { opacity: .8; }
+
+/* Perfumes: selector descendiente y pseudo-clase. */
+.catalogo-perfumes .perfume:hover { text-decoration: underline; }
+
+/* Equipos: atributo y combinador hijo. */
+.lista-equipos > li[data-clasificado="true"] { font-weight: 700; }
+
+/* Agrupar selectores con el mismo diseño. */
+.auto-card,
+.perfume,
+.lista-equipos li {
+  box-sizing: border-box;
+}

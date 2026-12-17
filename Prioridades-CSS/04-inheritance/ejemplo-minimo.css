@@ -1,0 +1,17 @@
+// Inheritance
+// Ejemplo mínimo para aislar el concepto.
+// Consulta teoria.md para reglas, contexto y limitaciones.
+
+body {
+  color: #222;
+  font-family: system-ui, sans-serif;
+}
+
+.contenedor {
+  border: 1px solid #777;
+}
+
+.contenedor p {
+  /* Hereda el color y la familia tipográfica del body. */
+  color: inherit;
+}

@@ -1,0 +1,25 @@
+// Media Queries: variantes en distintos contextos.
+// Cada bloque es independiente salvo que se indique lo contrario.
+
+/* Automóviles: catálogo pasa de una a tres columnas. */
+.auto-grid { display: grid; grid-template-columns: 1fr; }
+@media (min-width: 60rem) {
+  .auto-grid { grid-template-columns: repeat(3, 1fr); }
+}
+
+/* Perfumes: reducir padding en pantallas pequeñas. */
+.perfume-panel { padding: 2rem; }
+@media (max-width: 40rem) {
+  .perfume-panel { padding: 1rem; }
+}
+
+/* Equipos: cambiar orientación de ficha. */
+.team-card { display: flex; flex-direction: row; }
+@media (max-width: 35rem) {
+  .team-card { flex-direction: column; }
+}
+
+/* Tema oscuro según preferencia del sistema. */
+@media (prefers-color-scheme: dark) {
+  .catalogo { color: #f4f4f4; background: #171717; }
+}

@@ -1,0 +1,27 @@
+// Pseudo-elementos: variantes en distintos contextos.
+// Cada bloque es independiente salvo que se indique lo contrario.
+
+/* Automóviles: etiqueta decorativa de promoción. */
+.auto-card[data-oferta="true"]::before {
+  content: "OFERTA";
+  display: inline-block;
+  font-weight: 700;
+}
+
+/* Perfumes: línea decorativa después del título. */
+.perfume-title::after {
+  content: "";
+  display: block;
+  width: 3rem;
+  height: 2px;
+  background: currentColor;
+}
+
+/* Equipos: color del marcador de lista. */
+.team-list li::marker {
+  color: darkgreen;
+  font-weight: 700;
+}
+
+/* Selección de texto del catálogo. */
+.catalogo::selection { background: gold; color: black; }

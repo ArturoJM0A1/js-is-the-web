@@ -1,0 +1,16 @@
+// Specificity: variantes en distintos contextos.
+// Cada bloque es independiente salvo que se indique lo contrario.
+
+/* Auto: selector por clase. */
+.auto-card { color: navy; }
+.catalogo .auto-card { color: blue; }
+
+/* Perfume: ID frente a clases. */
+#perfume-principal { color: purple; }
+.perfume.destacado { color: black; }
+
+/* Equipo: :where() no agrega especificidad. */
+:where(.team-card) .nombre { font-weight: 700; }
+
+/* Diagnóstico: compara ID, clase y tipo por componentes,
+   no por la longitud visual del selector. */
