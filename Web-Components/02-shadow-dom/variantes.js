@@ -6,7 +6,6 @@ class AutoPanel extends HTMLElement {
   constructor() {
     super();
     const root = this.attachShadow({ mode: "open" });
-    root.innerHTML = "<style:invalid></style:invalid>"; // línea reemplazada abajo
     root.innerHTML = "<style>strong{color:navy}</style><strong>Toyota Corolla</strong>";
   }
 }
